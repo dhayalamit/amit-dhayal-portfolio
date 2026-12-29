@@ -276,7 +276,7 @@ export const portfolioConfig: PortfolioConfig = {
   },
 
   seo: {
-    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://amitdhayal.vercel.app",
+    siteUrl: process.env.NEXT_PUBLIC_SITE_URL || (process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : "http://localhost:3000"),
     title: "Amit Dhayal — Full-Stack Developer & AI Enthusiast",
     description:
       "Interactive 3D portfolio of Amit Dhayal, a Computer Science and Artificial Intelligence student building scalable full-stack web applications and intelligent software solutions.",
